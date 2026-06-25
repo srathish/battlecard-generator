@@ -1,0 +1,5 @@
+node_modules/
+.env
+*.log
+battlecard.md
+.DS_Store

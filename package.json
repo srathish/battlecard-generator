@@ -1,0 +1,28 @@
+{
+  "name": "battlecard-generator",
+  "version": "1.0.0",
+  "description": "Generate a competitive sales battlecard: positioning, feature comparison, trap-setting discovery questions, and landmines to handle.",
+  "type": "module",
+  "bin": {
+    "battlecard-generator": "src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": [
+    "sales-engineering",
+    "presales",
+    "competitive-intelligence",
+    "battlecard",
+    "claude",
+    "anthropic",
+    "ai"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.40.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
